@@ -2,13 +2,13 @@ Welcome to the mutant-hours wiki!
 
 ---------------
 #### Resources
-**Firebase Setup:** https://firebase.google.com/docs/web/setup
+**[Firebase Setup:](https://firebase.google.com/docs/web/setup)** How do I angular?
 
-**Angular 1 Style Guide:** https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md
+**[Angular 1 Style Guide:](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md)** Why is this important?
 
-**Use Strict:** http://www.w3schools.com/js/js_strict.asp
+**[Use Strict:](http://www.w3schools.com/js/js_strict.asp)** What does this do?
 
 ------------------
 #### Things to look up
-**Angular Loader:** https://www.npmjs.com/package/angular-loader
+**[Angular Loader:](https://www.npmjs.com/package/angular-loader)** Figure out when and why we need this.
 
