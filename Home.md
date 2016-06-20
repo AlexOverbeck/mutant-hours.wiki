@@ -8,6 +8,8 @@ Welcome to the mutant-hours wiki!
 
 **[Use Strict:](http://www.w3schools.com/js/js_strict.asp)** What does this do?
 
+**[Controller As Syntax:](https://github.com/johnpapa/angular-styleguide/tree/master/a1#controlleras-controller-syntax)**
+
 ------------------
 #### Things to look up
 **[Angular Loader:](https://www.npmjs.com/package/angular-loader)** Figure out when and why we need this.
