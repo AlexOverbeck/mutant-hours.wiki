@@ -14,3 +14,10 @@ Welcome to the mutant-hours wiki!
 #### Things to look up
 **[Angular Loader:](https://www.npmjs.com/package/angular-loader)** Figure out when and why we need this.
 
+-------------------
+# Day 2
+
+-------------------
+#### Resources
+
+**[AngularFire Docs](https://www.firebase.com/docs/web/libraries/angular/api.html):** Old docs for angular fire
