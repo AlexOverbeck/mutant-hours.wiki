@@ -30,4 +30,5 @@ Welcome to the mutant-hours wiki!
 #### Resources
 
 **[Defer Controller Logic to Services:](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#defer-controller-logic-to-services)** 
+
 **[Angular Factories](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#factories)**
