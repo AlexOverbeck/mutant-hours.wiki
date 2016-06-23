@@ -32,3 +32,5 @@ Welcome to the mutant-hours wiki!
 **[Defer Controller Logic to Services:](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#defer-controller-logic-to-services)** 
 
 **[Angular Factories](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#factories)**
+
+**[Services vs. Factories](http://stackoverflow.com/questions/14324451/angular-service-vs-angular-factory):** When should I use which.
