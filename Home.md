@@ -21,3 +21,12 @@ Welcome to the mutant-hours wiki!
 #### Resources
 
 **[AngularFire Docs](https://www.firebase.com/docs/web/libraries/angular/api.html):** Old docs for angular fire
+
+
+------------------
+# Day something after 2. _(I lost track)_
+
+---------------------
+#### Resources
+
+**[Defer Controller Logic to Services:](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#defer-controller-logic-to-services)** 
