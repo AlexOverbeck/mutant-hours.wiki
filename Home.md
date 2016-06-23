@@ -34,3 +34,5 @@ Welcome to the mutant-hours wiki!
 **[Angular Factories](https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md#factories)**
 
 **[Services vs. Factories](http://stackoverflow.com/questions/14324451/angular-service-vs-angular-factory):** When should I use which.
+
+**[Better Errors in Angular](http://stackoverflow.com/questions/26512323/readable-angular-js-errors)**
